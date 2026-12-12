@@ -1,13 +1,5 @@
 # Exercise 10: List of tuples
 
-# 1. Loop through the list and print each student as Ali scored 85.
-
- 
-# 3. Make a list of the names of students who passed (marks 70 or above).
-
-
-
-
 students = [("Ali", 85), ("Sara", 92), ("Ahmed", 76), ("Hina", 64)]
 
 
